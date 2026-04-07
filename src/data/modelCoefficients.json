@@ -1,0 +1,130 @@
+{
+  "mortality": {
+    "intercept": -0.9790726348001377,
+    "coefficients": {
+      "age": 0.6196341573123672,
+      "male": 0.2383263170332873,
+      "emergency": 0.5408400086269248,
+      "asa2": 0.06434063376566203,
+      "asa3": 0.440711604903012,
+      "asa4plus": 0.2165591794193945,
+      "dept_cardiothoracic": 0.13562461098280823,
+      "dept_neurosurgery": 0.09323172003917475,
+      "dept_general_surgery": 0.11989971617704188,
+      "or_duration": 0.37769020094558564,
+      "bmi_underweight": 0.3232952752212371,
+      "cpb": -0.09782067532858071,
+      "an_general": 0.16752986896780522
+    },
+    "scaler_mean": {
+      "age": 55.748081475259625,
+      "male": 0.4437709987782529,
+      "emergency": 0.09435132864996945,
+      "asa2": 0.5461973121563837,
+      "asa3": 0.08794670128283445,
+      "asa4plus": 0.006080100794135614,
+      "dept_cardiothoracic": 0.06728199450213805,
+      "dept_neurosurgery": 0.0771895998778253,
+      "dept_general_surgery": 0.26572044899205866,
+      "or_duration": 164.13871602015882,
+      "bmi_underweight": 0.05895884239462431,
+      "cpb": 0.01936660048869884,
+      "an_general": 0.7851634086744044
+    },
+    "scaler_std": {
+      "age": 16.03692482116299,
+      "male": 0.49682823935631165,
+      "emergency": 0.2923168750381271,
+      "asa2": 0.49786123402994736,
+      "asa3": 0.28321737061216806,
+      "asa4plus": 0.07773759173307328,
+      "dept_cardiothoracic": 0.2505097357749396,
+      "dept_neurosurgery": 0.26689204849240655,
+      "dept_general_surgery": 0.44171607620653286,
+      "or_duration": 120.7254746294141,
+      "bmi_underweight": 0.23554765398536084,
+      "cpb": 0.13780977931266286,
+      "an_general": 0.41070893629564303
+    },
+    "metrics": {
+      "auc_roc": 0.8751861568735758,
+      "brier_score": 0.1389663986850248,
+      "avg_precision": 0.12033794734200284,
+      "cv_auc_mean": 0.860221057975715,
+      "cv_auc_std": 0.013471967455250118
+    }
+  },
+  "icu_admission": {
+    "intercept": -1.6363270351778265,
+    "coefficients": {
+      "age": 0.2961099821040959,
+      "male": 0.10061961541389021,
+      "emergency": 0.5503603681894856,
+      "asa2": 0.13827737613889204,
+      "asa3": 0.6044461153868631,
+      "asa4plus": 0.31453101279012274,
+      "dept_cardiothoracic": 0.8200234739133069,
+      "dept_neurosurgery": 0.8141968517662984,
+      "dept_general_surgery": 0.3670290335303484,
+      "or_duration": 1.2745485214113434,
+      "bmi_underweight": 0.20003705178364592,
+      "cpb": 0.3303317361932166,
+      "an_general": 0.3388519174205312
+    },
+    "scaler_mean": {
+      "age": 55.748081475259625,
+      "male": 0.4437709987782529,
+      "emergency": 0.09435132864996945,
+      "asa2": 0.5461973121563837,
+      "asa3": 0.08794670128283445,
+      "asa4plus": 0.006080100794135614,
+      "dept_cardiothoracic": 0.06728199450213805,
+      "dept_neurosurgery": 0.0771895998778253,
+      "dept_general_surgery": 0.26572044899205866,
+      "or_duration": 164.13871602015882,
+      "bmi_underweight": 0.05895884239462431,
+      "cpb": 0.01936660048869884,
+      "an_general": 0.7851634086744044
+    },
+    "scaler_std": {
+      "age": 16.03692482116299,
+      "male": 0.49682823935631165,
+      "emergency": 0.2923168750381271,
+      "asa2": 0.49786123402994736,
+      "asa3": 0.28321737061216806,
+      "asa4plus": 0.07773759173307328,
+      "dept_cardiothoracic": 0.2505097357749396,
+      "dept_neurosurgery": 0.26689204849240655,
+      "dept_general_surgery": 0.44171607620653286,
+      "or_duration": 120.7254746294141,
+      "bmi_underweight": 0.23554765398536084,
+      "cpb": 0.13780977931266286,
+      "an_general": 0.41070893629564303
+    },
+    "metrics": {
+      "auc_roc": 0.9441705886619445,
+      "brier_score": 0.09083259928393543,
+      "avg_precision": 0.734430728225949,
+      "cv_auc_mean": 0.9464200657304331,
+      "cv_auc_std": 0.0020975210591620665
+    }
+  },
+  "feature_labels": {
+    "age": "Age (years)",
+    "male": "Male sex",
+    "emergency": "Emergency operation",
+    "asa2": "ASA 2 (vs ASA 1)",
+    "asa3": "ASA 3 (vs ASA 1)",
+    "asa4plus": "ASA 4+ (vs ASA 1)",
+    "dept_cardiothoracic": "Cardiothoracic Surgery dept",
+    "dept_neurosurgery": "Neurosurgery dept",
+    "dept_general_surgery": "General Surgery dept",
+    "or_duration": "OR duration (min)",
+    "bmi_underweight": "Underweight (BMI <18.5)",
+    "cpb": "Cardiopulmonary bypass",
+    "an_general": "General anesthesia"
+  },
+  "n_train": 104768,
+  "n_test": 26192,
+  "n_total": 130960
+}

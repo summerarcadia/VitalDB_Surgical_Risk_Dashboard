@@ -1,0 +1,3608 @@
+{
+  "department_atlas": [
+    {
+      "code": "GS",
+      "label": "General Surgery",
+      "cases": 34725,
+      "mortality_pct": 1.49,
+      "icu_pct": 9.88,
+      "emergency_pct": 10.4,
+      "median_age": 55.0,
+      "median_or_min": 140.0,
+      "median_los_days": 8.0
+    },
+    {
+      "code": "OS",
+      "label": "Orthopedic Surgery",
+      "cases": 17433,
+      "mortality_pct": 0.84,
+      "icu_pct": 3.75,
+      "emergency_pct": 9.56,
+      "median_age": 60.0,
+      "median_or_min": 145.0,
+      "median_los_days": 9.0
+    },
+    {
+      "code": "OT",
+      "label": "Ophthalmology",
+      "cases": 17249,
+      "mortality_pct": 0.31,
+      "icu_pct": 0.09,
+      "emergency_pct": 5.67,
+      "median_age": 65.0,
+      "median_or_min": 50.0,
+      "median_los_days": 1.0
+    },
+    {
+      "code": "OG",
+      "label": "Obstetrics & Gynaecology",
+      "cases": 12946,
+      "mortality_pct": 0.24,
+      "icu_pct": 2.09,
+      "emergency_pct": 14.49,
+      "median_age": 40.0,
+      "median_or_min": 120.0,
+      "median_los_days": 5.0
+    },
+    {
+      "code": "UR",
+      "label": "Urology",
+      "cases": 12230,
+      "mortality_pct": 0.59,
+      "icu_pct": 0.97,
+      "emergency_pct": 1.78,
+      "median_age": 65.0,
+      "median_or_min": 120.0,
+      "median_los_days": 4.0
+    },
+    {
+      "code": "OL",
+      "label": "Oto-laryngology",
+      "cases": 11702,
+      "mortality_pct": 1.6,
+      "icu_pct": 6.01,
+      "emergency_pct": 5.61,
+      "median_age": 55.0,
+      "median_or_min": 120.0,
+      "median_los_days": 4.0
+    },
+    {
+      "code": "NS",
+      "label": "Neurosurgery",
+      "cases": 10172,
+      "mortality_pct": 2.09,
+      "icu_pct": 43.39,
+      "emergency_pct": 18.2,
+      "median_age": 55.0,
+      "median_or_min": 220.0,
+      "median_los_days": 8.0
+    },
+    {
+      "code": "CTS",
+      "label": "Cardiothoracic Surgery",
+      "cases": 8754,
+      "mortality_pct": 3.43,
+      "icu_pct": 58.68,
+      "emergency_pct": 12.07,
+      "median_age": 62.5,
+      "median_or_min": 230.0,
+      "median_los_days": 10.0
+    },
+    {
+      "code": "PS",
+      "label": "Plastic Surgery",
+      "cases": 5157,
+      "mortality_pct": 0.39,
+      "icu_pct": 2.87,
+      "emergency_pct": 6.07,
+      "median_age": 45.0,
+      "median_or_min": 160.0,
+      "median_los_days": 7.0
+    },
+    {
+      "code": "RAD",
+      "label": "Radiology",
+      "cases": 379,
+      "mortality_pct": 0.53,
+      "icu_pct": 9.5,
+      "emergency_pct": 9.76,
+      "median_age": 60.0,
+      "median_or_min": 110.0,
+      "median_los_days": 3.0
+    },
+    {
+      "code": "IM",
+      "label": "Internal Medicine",
+      "cases": 89,
+      "mortality_pct": 11.24,
+      "icu_pct": 10.11,
+      "emergency_pct": 56.18,
+      "median_age": 60.0,
+      "median_or_min": 110.0,
+      "median_los_days": 6.0
+    },
+    {
+      "code": "AN",
+      "label": "Anesthesiology",
+      "cases": 68,
+      "mortality_pct": 5.88,
+      "icu_pct": 7.35,
+      "emergency_pct": 17.65,
+      "median_age": 55.0,
+      "median_or_min": 132.5,
+      "median_los_days": 2.0
+    },
+    {
+      "code": "PED",
+      "label": "Pediatrics",
+      "cases": 38,
+      "mortality_pct": 0.0,
+      "icu_pct": 0.0,
+      "emergency_pct": 5.26,
+      "median_age": 25.0,
+      "median_or_min": 127.5,
+      "median_los_days": 4.0
+    }
+  ],
+  "emergency_dashboard": [
+    {
+      "code": "IM",
+      "label": "Internal Medicine",
+      "cases": 89,
+      "emergency_pct": 56.18,
+      "elective_mortality": 12.82,
+      "emergency_mortality": 10.0,
+      "elective_icu": 10.26,
+      "emergency_icu": 10.0,
+      "emergency_count": 50,
+      "elective_count": 39
+    },
+    {
+      "code": "NS",
+      "label": "Neurosurgery",
+      "cases": 10172,
+      "emergency_pct": 18.2,
+      "elective_mortality": 0.91,
+      "emergency_mortality": 7.4,
+      "elective_icu": 41.17,
+      "emergency_icu": 53.38,
+      "emergency_count": 1851,
+      "elective_count": 8321
+    },
+    {
+      "code": "AN",
+      "label": "Anesthesiology",
+      "cases": 68,
+      "emergency_pct": 17.65,
+      "elective_mortality": 1.79,
+      "emergency_mortality": 25.0,
+      "elective_icu": 3.57,
+      "emergency_icu": 25.0,
+      "emergency_count": 12,
+      "elective_count": 56
+    },
+    {
+      "code": "OG",
+      "label": "Obstetrics & Gynaecology",
+      "cases": 12946,
+      "emergency_pct": 14.49,
+      "elective_mortality": 0.21,
+      "emergency_mortality": 0.43,
+      "elective_icu": 1.91,
+      "emergency_icu": 3.14,
+      "emergency_count": 1876,
+      "elective_count": 11070
+    },
+    {
+      "code": "CTS",
+      "label": "Cardiothoracic Surgery",
+      "cases": 8754,
+      "emergency_pct": 12.07,
+      "elective_mortality": 2.18,
+      "emergency_mortality": 12.49,
+      "elective_icu": 58.01,
+      "emergency_icu": 63.58,
+      "emergency_count": 1057,
+      "elective_count": 7697
+    },
+    {
+      "code": "GS",
+      "label": "General Surgery",
+      "cases": 34725,
+      "emergency_pct": 10.4,
+      "elective_mortality": 0.76,
+      "emergency_mortality": 7.7,
+      "elective_icu": 6.95,
+      "emergency_icu": 35.11,
+      "emergency_count": 3611,
+      "elective_count": 31114
+    },
+    {
+      "code": "RAD",
+      "label": "Radiology",
+      "cases": 379,
+      "emergency_pct": 9.76,
+      "elective_mortality": 0.29,
+      "emergency_mortality": 2.7,
+      "elective_icu": 3.8,
+      "emergency_icu": 62.16,
+      "emergency_count": 37,
+      "elective_count": 342
+    },
+    {
+      "code": "OS",
+      "label": "Orthopedic Surgery",
+      "cases": 17433,
+      "emergency_pct": 9.56,
+      "elective_mortality": 0.69,
+      "emergency_mortality": 2.34,
+      "elective_icu": 3.22,
+      "emergency_icu": 8.76,
+      "emergency_count": 1667,
+      "elective_count": 15766
+    },
+    {
+      "code": "PS",
+      "label": "Plastic Surgery",
+      "cases": 5157,
+      "emergency_pct": 6.07,
+      "elective_mortality": 0.39,
+      "emergency_mortality": 0.32,
+      "elective_icu": 2.7,
+      "emergency_icu": 5.43,
+      "emergency_count": 313,
+      "elective_count": 4844
+    },
+    {
+      "code": "OT",
+      "label": "Ophthalmology",
+      "cases": 17249,
+      "emergency_pct": 5.67,
+      "elective_mortality": 0.31,
+      "emergency_mortality": 0.2,
+      "elective_icu": 0.05,
+      "emergency_icu": 0.72,
+      "emergency_count": 978,
+      "elective_count": 16271
+    },
+    {
+      "code": "OL",
+      "label": "Oto-laryngology",
+      "cases": 11702,
+      "emergency_pct": 5.61,
+      "elective_mortality": 0.89,
+      "emergency_mortality": 13.57,
+      "elective_icu": 3.91,
+      "emergency_icu": 41.31,
+      "emergency_count": 656,
+      "elective_count": 11046
+    },
+    {
+      "code": "PED",
+      "label": "Pediatrics",
+      "cases": 38,
+      "emergency_pct": 5.26,
+      "elective_mortality": 0.0,
+      "emergency_mortality": null,
+      "elective_icu": 0.0,
+      "emergency_icu": null,
+      "emergency_count": 2,
+      "elective_count": 36
+    },
+    {
+      "code": "UR",
+      "label": "Urology",
+      "cases": 12230,
+      "emergency_pct": 1.78,
+      "elective_mortality": 0.54,
+      "emergency_mortality": 3.21,
+      "elective_icu": 0.92,
+      "emergency_icu": 4.13,
+      "emergency_count": 218,
+      "elective_count": 12012
+    }
+  ],
+  "bmi_curve": [
+    {
+      "bmi_lo": 14,
+      "bmi_hi": 16,
+      "bmi_mid": 15.0,
+      "cases": 1044,
+      "mortality_pct": 6.23,
+      "icu_pct": 29.21
+    },
+    {
+      "bmi_lo": 16,
+      "bmi_hi": 18,
+      "bmi_mid": 17.0,
+      "cases": 4443,
+      "mortality_pct": 3.51,
+      "icu_pct": 20.05
+    },
+    {
+      "bmi_lo": 18,
+      "bmi_hi": 20,
+      "bmi_mid": 19.0,
+      "cases": 10268,
+      "mortality_pct": 2.1,
+      "icu_pct": 13.89
+    },
+    {
+      "bmi_lo": 20,
+      "bmi_hi": 22,
+      "bmi_mid": 21.0,
+      "cases": 21572,
+      "mortality_pct": 1.55,
+      "icu_pct": 11.82
+    },
+    {
+      "bmi_lo": 22,
+      "bmi_hi": 24,
+      "bmi_mid": 23.0,
+      "cases": 32471,
+      "mortality_pct": 0.81,
+      "icu_pct": 10.87
+    },
+    {
+      "bmi_lo": 24,
+      "bmi_hi": 26,
+      "bmi_mid": 25.0,
+      "cases": 27488,
+      "mortality_pct": 0.79,
+      "icu_pct": 10.52
+    },
+    {
+      "bmi_lo": 26,
+      "bmi_hi": 28,
+      "bmi_mid": 27.0,
+      "cases": 17126,
+      "mortality_pct": 0.37,
+      "icu_pct": 9.25
+    },
+    {
+      "bmi_lo": 28,
+      "bmi_hi": 30,
+      "bmi_mid": 29.0,
+      "cases": 7678,
+      "mortality_pct": 0.66,
+      "icu_pct": 8.82
+    },
+    {
+      "bmi_lo": 30,
+      "bmi_hi": 32,
+      "bmi_mid": 31.0,
+      "cases": 3423,
+      "mortality_pct": 0.53,
+      "icu_pct": 9.9
+    },
+    {
+      "bmi_lo": 32,
+      "bmi_hi": 34,
+      "bmi_mid": 33.0,
+      "cases": 1634,
+      "mortality_pct": 0.49,
+      "icu_pct": 9.06
+    },
+    {
+      "bmi_lo": 34,
+      "bmi_hi": 36,
+      "bmi_mid": 35.0,
+      "cases": 736,
+      "mortality_pct": 0.95,
+      "icu_pct": 10.87
+    },
+    {
+      "bmi_lo": 36,
+      "bmi_hi": 38,
+      "bmi_mid": 37.0,
+      "cases": 292,
+      "mortality_pct": 1.71,
+      "icu_pct": 10.62
+    },
+    {
+      "bmi_lo": 38,
+      "bmi_hi": 40,
+      "bmi_mid": 39.0,
+      "cases": 161,
+      "mortality_pct": 0.0,
+      "icu_pct": 9.94
+    },
+    {
+      "bmi_lo": 40,
+      "bmi_hi": 42,
+      "bmi_mid": 41.0,
+      "cases": 89,
+      "mortality_pct": 0.0,
+      "icu_pct": 10.11
+    },
+    {
+      "bmi_lo": 42,
+      "bmi_hi": 44,
+      "bmi_mid": 43.0,
+      "cases": 32,
+      "mortality_pct": 6.25,
+      "icu_pct": 6.25
+    }
+  ],
+  "bmi_bands": [
+    {
+      "label": "Underweight",
+      "cases": 7768,
+      "mortality_pct": 3.9,
+      "icu_pct": 21.02
+    },
+    {
+      "label": "Normal",
+      "cases": 78106,
+      "mortality_pct": 1.18,
+      "icu_pct": 11.3
+    },
+    {
+      "label": "Overweight",
+      "cases": 36653,
+      "mortality_pct": 0.53,
+      "icu_pct": 9.64
+    },
+    {
+      "label": "Obese",
+      "cases": 5317,
+      "mortality_pct": 0.49,
+      "icu_pct": 9.7
+    },
+    {
+      "label": "Morbidly Obese",
+      "cases": 1157,
+      "mortality_pct": 1.47,
+      "icu_pct": 11.24
+    }
+  ],
+  "bmi_underweight_by_dept": [
+    {
+      "label": "General Surgery",
+      "cases": 2636,
+      "pct_of_underweight": 33.9
+    },
+    {
+      "label": "Orthopedic Surgery",
+      "cases": 809,
+      "pct_of_underweight": 10.4
+    },
+    {
+      "label": "Obstetrics & Gynaecology",
+      "cases": 770,
+      "pct_of_underweight": 9.9
+    },
+    {
+      "label": "Cardiothoracic Surgery",
+      "cases": 740,
+      "pct_of_underweight": 9.5
+    },
+    {
+      "label": "Ophthalmology",
+      "cases": 708,
+      "pct_of_underweight": 9.1
+    },
+    {
+      "label": "Oto-laryngology",
+      "cases": 672,
+      "pct_of_underweight": 8.7
+    },
+    {
+      "label": "Neurosurgery",
+      "cases": 587,
+      "pct_of_underweight": 7.6
+    },
+    {
+      "label": "Urology",
+      "cases": 493,
+      "pct_of_underweight": 6.3
+    },
+    {
+      "label": "Plastic Surgery",
+      "cases": 324,
+      "pct_of_underweight": 4.2
+    },
+    {
+      "label": "Radiology",
+      "cases": 11,
+      "pct_of_underweight": 0.1
+    }
+  ],
+  "totals": {
+    "total_ops": 130960,
+    "total_deaths": 1555,
+    "total_icu": 14941,
+    "overall_mortality_pct": 1.19,
+    "overall_icu_pct": 11.41,
+    "overall_emergency_pct": 9.42
+  },
+  "patient_journeys": [
+    {
+      "id": "451398",
+      "dept": "Oto-laryngology",
+      "age": 60,
+      "emergency": false,
+      "outcome": "Died",
+      "or_in_h": 108.7,
+      "or_out_h": 110.8,
+      "icu_in_h": 110.9,
+      "icu_out_h": 133.6,
+      "discharge_h": 2351.9,
+      "death_h": 2350.2,
+      "los_days": 98.0
+    },
+    {
+      "id": "468732",
+      "dept": "General Surgery",
+      "age": 85,
+      "emergency": true,
+      "outcome": "Died",
+      "or_in_h": 20.9,
+      "or_out_h": 22.5,
+      "icu_in_h": 22.6,
+      "icu_out_h": 452.2,
+      "discharge_h": 791.9,
+      "death_h": 2966.2,
+      "los_days": 33.0
+    },
+    {
+      "id": "413658",
+      "dept": "General Surgery",
+      "age": 65,
+      "emergency": true,
+      "outcome": "Died",
+      "or_in_h": 23.2,
+      "or_out_h": 25.6,
+      "icu_in_h": 22.0,
+      "icu_out_h": 43.3,
+      "discharge_h": 767.9,
+      "death_h": 751.7,
+      "los_days": 32.0
+    },
+    {
+      "id": "438654",
+      "dept": "General Surgery",
+      "age": 55,
+      "emergency": false,
+      "outcome": "Died",
+      "or_in_h": 131.2,
+      "or_out_h": 140.8,
+      "icu_in_h": 140.8,
+      "icu_out_h": 570.8,
+      "discharge_h": 575.9,
+      "death_h": 569.2,
+      "los_days": 24.0
+    },
+    {
+      "id": "476773",
+      "dept": "General Surgery",
+      "age": 60,
+      "emergency": false,
+      "outcome": "Died",
+      "or_in_h": 55.6,
+      "or_out_h": 61.1,
+      "icu_in_h": 61.2,
+      "icu_out_h": 84.7,
+      "discharge_h": 359.9,
+      "death_h": 4435.2,
+      "los_days": 15.0
+    },
+    {
+      "id": "415237",
+      "dept": "Urology",
+      "age": 85,
+      "emergency": false,
+      "outcome": "Died",
+      "or_in_h": 33.1,
+      "or_out_h": 38.8,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 239.9,
+      "death_h": 4188.5,
+      "los_days": 10.0
+    },
+    {
+      "id": "466736",
+      "dept": "Cardiothoracic Surgery",
+      "age": 60,
+      "emergency": false,
+      "outcome": "Died",
+      "or_in_h": 55.9,
+      "or_out_h": 61.0,
+      "icu_in_h": 61.1,
+      "icu_out_h": 84.0,
+      "discharge_h": 215.9,
+      "death_h": 18691.3,
+      "los_days": 9.0
+    },
+    {
+      "id": "493153",
+      "dept": "General Surgery",
+      "age": 60,
+      "emergency": true,
+      "outcome": "Died",
+      "or_in_h": 42.7,
+      "or_out_h": 45.7,
+      "icu_in_h": 15.5,
+      "icu_out_h": 42.4,
+      "discharge_h": 47.9,
+      "death_h": 39.1,
+      "los_days": 2.0
+    },
+    {
+      "id": "489841",
+      "dept": "Cardiothoracic Surgery",
+      "age": 75,
+      "emergency": false,
+      "outcome": "ICU",
+      "or_in_h": 203.2,
+      "or_out_h": 212.5,
+      "icu_in_h": 212.7,
+      "icu_out_h": 260.0,
+      "discharge_h": 599.9,
+      "death_h": null,
+      "los_days": 25.0
+    },
+    {
+      "id": "431932",
+      "dept": "Cardiothoracic Surgery",
+      "age": 55,
+      "emergency": true,
+      "outcome": "ICU",
+      "or_in_h": 40.3,
+      "or_out_h": 50.0,
+      "icu_in_h": 26.0,
+      "icu_out_h": 69.0,
+      "discharge_h": 335.9,
+      "death_h": null,
+      "los_days": 14.0
+    },
+    {
+      "id": "428000",
+      "dept": "Neurosurgery",
+      "age": 65,
+      "emergency": false,
+      "outcome": "ICU",
+      "or_in_h": 151.7,
+      "or_out_h": 157.5,
+      "icu_in_h": 157.8,
+      "icu_out_h": 180.9,
+      "discharge_h": 287.9,
+      "death_h": null,
+      "los_days": 12.0
+    },
+    {
+      "id": "484897",
+      "dept": "General Surgery",
+      "age": 75,
+      "emergency": true,
+      "outcome": "ICU",
+      "or_in_h": 1.8,
+      "or_out_h": 5.3,
+      "icu_in_h": 5.4,
+      "icu_out_h": 41.8,
+      "discharge_h": 287.9,
+      "death_h": null,
+      "los_days": 12.0
+    },
+    {
+      "id": "460457",
+      "dept": "General Surgery",
+      "age": 60,
+      "emergency": false,
+      "outcome": "ICU",
+      "or_in_h": 66.8,
+      "or_out_h": 69.6,
+      "icu_in_h": 69.7,
+      "icu_out_h": 83.8,
+      "discharge_h": 263.9,
+      "death_h": null,
+      "los_days": 11.0
+    },
+    {
+      "id": "421886",
+      "dept": "General Surgery",
+      "age": 80,
+      "emergency": false,
+      "outcome": "ICU",
+      "or_in_h": 55.8,
+      "or_out_h": 59.2,
+      "icu_in_h": 59.2,
+      "icu_out_h": 84.7,
+      "discharge_h": 215.9,
+      "death_h": null,
+      "los_days": 9.0
+    },
+    {
+      "id": "485730",
+      "dept": "General Surgery",
+      "age": 70,
+      "emergency": false,
+      "outcome": "ICU",
+      "or_in_h": 112.8,
+      "or_out_h": 115.5,
+      "icu_in_h": 115.4,
+      "icu_out_h": 132.9,
+      "discharge_h": 215.9,
+      "death_h": null,
+      "los_days": 9.0
+    },
+    {
+      "id": "492409",
+      "dept": "Cardiothoracic Surgery",
+      "age": 85,
+      "emergency": false,
+      "outcome": "ICU",
+      "or_in_h": 55.8,
+      "or_out_h": 58.4,
+      "icu_in_h": 58.4,
+      "icu_out_h": 89.3,
+      "discharge_h": 167.9,
+      "death_h": null,
+      "los_days": 7.0
+    },
+    {
+      "id": "417594",
+      "dept": "General Surgery",
+      "age": 55,
+      "emergency": true,
+      "outcome": "Routine",
+      "or_in_h": 379.0,
+      "or_out_h": 381.2,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 575.9,
+      "death_h": null,
+      "los_days": 24.0
+    },
+    {
+      "id": "440994",
+      "dept": "Neurosurgery",
+      "age": 40,
+      "emergency": false,
+      "outcome": "Routine",
+      "or_in_h": 183.2,
+      "or_out_h": 184.9,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 263.9,
+      "death_h": null,
+      "los_days": 11.0
+    },
+    {
+      "id": "456654",
+      "dept": "General Surgery",
+      "age": 55,
+      "emergency": false,
+      "outcome": "Routine",
+      "or_in_h": 59.8,
+      "or_out_h": 63.2,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 239.9,
+      "death_h": null,
+      "los_days": 10.0
+    },
+    {
+      "id": "459855",
+      "dept": "Obstetrics & Gynaecology",
+      "age": 60,
+      "emergency": false,
+      "outcome": "Routine",
+      "or_in_h": 38.2,
+      "or_out_h": 42.7,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 239.9,
+      "death_h": null,
+      "los_days": 10.0
+    },
+    {
+      "id": "412336",
+      "dept": "General Surgery",
+      "age": 75,
+      "emergency": true,
+      "outcome": "Routine",
+      "or_in_h": 16.1,
+      "or_out_h": 18.7,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 215.9,
+      "death_h": null,
+      "los_days": 9.0
+    },
+    {
+      "id": "464655",
+      "dept": "Obstetrics & Gynaecology",
+      "age": 50,
+      "emergency": true,
+      "outcome": "Routine",
+      "or_in_h": 37.4,
+      "or_out_h": 41.1,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 215.9,
+      "death_h": null,
+      "los_days": 9.0
+    },
+    {
+      "id": "453821",
+      "dept": "Obstetrics & Gynaecology",
+      "age": 30,
+      "emergency": true,
+      "outcome": "Routine",
+      "or_in_h": 7.7,
+      "or_out_h": 8.8,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 167.9,
+      "death_h": null,
+      "los_days": 7.0
+    },
+    {
+      "id": "490309",
+      "dept": "Cardiothoracic Surgery",
+      "age": 55,
+      "emergency": false,
+      "outcome": "Routine",
+      "or_in_h": 38.5,
+      "or_out_h": 40.8,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 119.9,
+      "death_h": null,
+      "los_days": 5.0
+    },
+    {
+      "id": "420775",
+      "dept": "Oto-laryngology",
+      "age": 60,
+      "emergency": false,
+      "outcome": "Routine",
+      "or_in_h": 34.0,
+      "or_out_h": 36.6,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 95.9,
+      "death_h": null,
+      "los_days": 4.0
+    },
+    {
+      "id": "482690",
+      "dept": "Ophthalmology",
+      "age": 60,
+      "emergency": true,
+      "outcome": "Routine",
+      "or_in_h": 16.8,
+      "or_out_h": 19.0,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 95.9,
+      "death_h": null,
+      "los_days": 4.0
+    },
+    {
+      "id": "408740",
+      "dept": "General Surgery",
+      "age": 40,
+      "emergency": false,
+      "outcome": "Routine",
+      "or_in_h": 33.8,
+      "or_out_h": 36.8,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 71.9,
+      "death_h": null,
+      "los_days": 3.0
+    },
+    {
+      "id": "474761",
+      "dept": "Plastic Surgery",
+      "age": 20,
+      "emergency": false,
+      "outcome": "Routine",
+      "or_in_h": 33.8,
+      "or_out_h": 35.2,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 71.9,
+      "death_h": null,
+      "los_days": 3.0
+    },
+    {
+      "id": "405266",
+      "dept": "General Surgery",
+      "age": 45,
+      "emergency": false,
+      "outcome": "Routine",
+      "or_in_h": 35.7,
+      "or_out_h": 36.7,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 71.9,
+      "death_h": null,
+      "los_days": 3.0
+    },
+    {
+      "id": "498246",
+      "dept": "General Surgery",
+      "age": 25,
+      "emergency": true,
+      "outcome": "Routine",
+      "or_in_h": 17.0,
+      "or_out_h": 18.0,
+      "icu_in_h": null,
+      "icu_out_h": null,
+      "discharge_h": 47.9,
+      "death_h": null,
+      "los_days": 2.0
+    }
+  ],
+  "anesthesia_los": [
+    {
+      "type": "General",
+      "cases": 102790,
+      "median": 6.0,
+      "q25": 4.0,
+      "q75": 10.0,
+      "p10": 3.0,
+      "p90": 19.0,
+      "mean": 11.1,
+      "mortality_pct": 1.4,
+      "icu_pct": 14.31
+    },
+    {
+      "type": "MAC",
+      "cases": 15013,
+      "median": 1.0,
+      "q25": 1.0,
+      "q75": 3.0,
+      "p10": 1.0,
+      "p90": 4.0,
+      "mean": 3.4,
+      "mortality_pct": 0.41,
+      "icu_pct": 0.33
+    },
+    {
+      "type": "Neuraxial",
+      "cases": 12995,
+      "median": 7.0,
+      "q25": 4.0,
+      "q75": 11.0,
+      "p10": 3.0,
+      "p90": 18.0,
+      "mean": 9.9,
+      "mortality_pct": 0.38,
+      "icu_pct": 1.34
+    },
+    {
+      "type": "Regional",
+      "cases": 162,
+      "median": 7.5,
+      "q25": 4.0,
+      "q75": 17.0,
+      "p10": 3.0,
+      "p90": 33.8,
+      "mean": 13.9,
+      "mortality_pct": 3.7,
+      "icu_pct": 6.17
+    }
+  ],
+  "anesthesia_los_by_dept": [
+    {
+      "type": "General",
+      "dept": "General Surgery",
+      "cases": 32943,
+      "median": 8.0,
+      "q25": 5.0,
+      "q75": 11.0
+    },
+    {
+      "type": "General",
+      "dept": "Orthopedic Surgery",
+      "cases": 10002,
+      "median": 8.0,
+      "q25": 5.0,
+      "q75": 13.0
+    },
+    {
+      "type": "General",
+      "dept": "Obstetrics & Gynaecology",
+      "cases": 10076,
+      "median": 5.0,
+      "q25": 4.0,
+      "q75": 7.0
+    },
+    {
+      "type": "General",
+      "dept": "Neurosurgery",
+      "cases": 10108,
+      "median": 8.0,
+      "q25": 5.0,
+      "q75": 13.0
+    },
+    {
+      "type": "General",
+      "dept": "Cardiothoracic Surgery",
+      "cases": 8559,
+      "median": 10.0,
+      "q25": 6.0,
+      "q75": 17.0
+    },
+    {
+      "type": "General",
+      "dept": "Oto-laryngology",
+      "cases": 10791,
+      "median": 4.0,
+      "q25": 3.0,
+      "q75": 5.0
+    },
+    {
+      "type": "General",
+      "dept": "Urology",
+      "cases": 10847,
+      "median": 4.0,
+      "q25": 3.0,
+      "q75": 6.0
+    },
+    {
+      "type": "MAC",
+      "dept": "General Surgery",
+      "cases": 208,
+      "median": 5.0,
+      "q25": 3.0,
+      "q75": 11.0
+    },
+    {
+      "type": "MAC",
+      "dept": "Orthopedic Surgery",
+      "cases": 88,
+      "median": 4.0,
+      "q25": 2.0,
+      "q75": 16.0
+    },
+    {
+      "type": "MAC",
+      "dept": "Obstetrics & Gynaecology",
+      "cases": 68,
+      "median": 2.0,
+      "q25": 2.0,
+      "q75": 3.0
+    },
+    {
+      "type": "MAC",
+      "dept": "Neurosurgery",
+      "cases": 50,
+      "median": 12.0,
+      "q25": 7.0,
+      "q75": 26.0
+    },
+    {
+      "type": "MAC",
+      "dept": "Cardiothoracic Surgery",
+      "cases": 190,
+      "median": 60.0,
+      "q25": 33.0,
+      "q75": 129.0
+    },
+    {
+      "type": "MAC",
+      "dept": "Oto-laryngology",
+      "cases": 907,
+      "median": 3.0,
+      "q25": 3.0,
+      "q75": 4.0
+    },
+    {
+      "type": "Neuraxial",
+      "dept": "General Surgery",
+      "cases": 1559,
+      "median": 3.0,
+      "q25": 3.0,
+      "q75": 4.0
+    },
+    {
+      "type": "Neuraxial",
+      "dept": "Orthopedic Surgery",
+      "cases": 7220,
+      "median": 10.0,
+      "q25": 6.0,
+      "q75": 16.0
+    },
+    {
+      "type": "Neuraxial",
+      "dept": "Obstetrics & Gynaecology",
+      "cases": 2802,
+      "median": 6.0,
+      "q25": 5.0,
+      "q75": 8.0
+    },
+    {
+      "type": "Neuraxial",
+      "dept": "Urology",
+      "cases": 1363,
+      "median": 3.0,
+      "q25": 3.0,
+      "q75": 3.0
+    }
+  ],
+  "cpb_flow": {
+    "cts_total": 8754,
+    "cpb_yes": 2512,
+    "cpb_no": 6242,
+    "cpb_yes_icu": 2479,
+    "cpb_yes_no_icu": 33,
+    "cpb_no_icu": 2658,
+    "cpb_no_no_icu": 3584,
+    "cpb_yes_icu_died": 127,
+    "cpb_yes_icu_survived": 2352,
+    "cpb_yes_no_icu_died": 6,
+    "cpb_no_icu_died": 138,
+    "cpb_no_icu_survived": 2520,
+    "cpb_no_no_icu_died": 29,
+    "cpb_yes_mortality": 5.29,
+    "cpb_no_mortality": 2.68,
+    "cpb_yes_icu_rate": 98.69,
+    "cpb_no_icu_rate": 42.58
+  },
+  "cpb_age_bins": [
+    {
+      "age_band": "20-29",
+      "cpb_yes": 118,
+      "cpb_no": 297
+    },
+    {
+      "age_band": "30-39",
+      "cpb_yes": 119,
+      "cpb_no": 274
+    },
+    {
+      "age_band": "40-49",
+      "cpb_yes": 199,
+      "cpb_no": 564
+    },
+    {
+      "age_band": "50-59",
+      "cpb_yes": 325,
+      "cpb_no": 1206
+    },
+    {
+      "age_band": "60-69",
+      "cpb_yes": 707,
+      "cpb_no": 1923
+    },
+    {
+      "age_band": "70-79",
+      "cpb_yes": 805,
+      "cpb_no": 1601
+    },
+    {
+      "age_band": "80-89",
+      "cpb_yes": 236,
+      "cpb_no": 374
+    }
+  ],
+  "or_by_dept": [
+    {
+      "dept": "Cardiothoracic Surgery",
+      "cases": 8754,
+      "median": 230.0,
+      "q25": 150.0,
+      "q75": 395.0,
+      "p10": 100.0,
+      "p90": 520.0,
+      "mean": 281.0,
+      "pct_over_4h": 46.6,
+      "pct_over_6h": 29.0
+    },
+    {
+      "dept": "Neurosurgery",
+      "cases": 10172,
+      "median": 220.0,
+      "q25": 150.0,
+      "q75": 315.0,
+      "p10": 110.0,
+      "p90": 415.0,
+      "mean": 249.0,
+      "pct_over_4h": 43.2,
+      "pct_over_6h": 16.8
+    },
+    {
+      "dept": "Plastic Surgery",
+      "cases": 5157,
+      "median": 160.0,
+      "q25": 105.0,
+      "q75": 245.0,
+      "p10": 75.0,
+      "p90": 460.0,
+      "mean": 209.0,
+      "pct_over_4h": 25.3,
+      "pct_over_6h": 14.4
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "cases": 17433,
+      "median": 145.0,
+      "q25": 110.0,
+      "q75": 195.0,
+      "p10": 85.0,
+      "p90": 275.0,
+      "mean": 167.0,
+      "pct_over_4h": 14.4,
+      "pct_over_6h": 3.7
+    },
+    {
+      "dept": "General Surgery",
+      "cases": 34725,
+      "median": 140.0,
+      "q25": 95.0,
+      "q75": 230.0,
+      "p10": 70.0,
+      "p90": 320.0,
+      "mean": 173.0,
+      "pct_over_4h": 22.5,
+      "pct_over_6h": 6.0
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "cases": 12946,
+      "median": 120.0,
+      "q25": 85.0,
+      "q75": 175.0,
+      "p10": 60.0,
+      "p90": 245.0,
+      "mean": 142.0,
+      "pct_over_4h": 10.3,
+      "pct_over_6h": 2.9
+    },
+    {
+      "dept": "Oto-laryngology",
+      "cases": 11702,
+      "median": 120.0,
+      "q25": 85.0,
+      "q75": 185.0,
+      "p10": 65.0,
+      "p90": 275.0,
+      "mean": 153.0,
+      "pct_over_4h": 13.7,
+      "pct_over_6h": 4.1
+    },
+    {
+      "dept": "Urology",
+      "cases": 12230,
+      "median": 120.0,
+      "q25": 65.0,
+      "q75": 185.0,
+      "p10": 45.0,
+      "p90": 260.0,
+      "mean": 139.0,
+      "pct_over_4h": 12.4,
+      "pct_over_6h": 3.0
+    }
+  ],
+  "or_duration_histogram": [
+    {
+      "bin_lo": 0,
+      "bin_hi": 30,
+      "bin_mid": 15,
+      "count": 1193
+    },
+    {
+      "bin_lo": 30,
+      "bin_hi": 60,
+      "bin_mid": 45,
+      "count": 15519
+    },
+    {
+      "bin_lo": 60,
+      "bin_hi": 90,
+      "bin_mid": 75,
+      "count": 19337
+    },
+    {
+      "bin_lo": 90,
+      "bin_hi": 120,
+      "bin_mid": 105,
+      "count": 20996
+    },
+    {
+      "bin_lo": 120,
+      "bin_hi": 150,
+      "bin_mid": 135,
+      "count": 17679
+    },
+    {
+      "bin_lo": 150,
+      "bin_hi": 180,
+      "bin_mid": 165,
+      "count": 13177
+    },
+    {
+      "bin_lo": 180,
+      "bin_hi": 210,
+      "bin_mid": 195,
+      "count": 9608
+    },
+    {
+      "bin_lo": 210,
+      "bin_hi": 240,
+      "bin_mid": 225,
+      "count": 7528
+    },
+    {
+      "bin_lo": 240,
+      "bin_hi": 270,
+      "bin_mid": 255,
+      "count": 5894
+    },
+    {
+      "bin_lo": 270,
+      "bin_hi": 300,
+      "bin_mid": 285,
+      "count": 4512
+    },
+    {
+      "bin_lo": 300,
+      "bin_hi": 330,
+      "bin_mid": 315,
+      "count": 3481
+    },
+    {
+      "bin_lo": 330,
+      "bin_hi": 360,
+      "bin_mid": 345,
+      "count": 2668
+    },
+    {
+      "bin_lo": 360,
+      "bin_hi": 390,
+      "bin_mid": 375,
+      "count": 2005
+    },
+    {
+      "bin_lo": 390,
+      "bin_hi": 420,
+      "bin_mid": 405,
+      "count": 1557
+    },
+    {
+      "bin_lo": 420,
+      "bin_hi": 450,
+      "bin_mid": 435,
+      "count": 1273
+    },
+    {
+      "bin_lo": 450,
+      "bin_hi": 480,
+      "bin_mid": 465,
+      "count": 988
+    },
+    {
+      "bin_lo": 480,
+      "bin_hi": 510,
+      "bin_mid": 495,
+      "count": 834
+    },
+    {
+      "bin_lo": 510,
+      "bin_hi": 540,
+      "bin_mid": 525,
+      "count": 677
+    },
+    {
+      "bin_lo": 540,
+      "bin_hi": 570,
+      "bin_mid": 555,
+      "count": 479
+    },
+    {
+      "bin_lo": 570,
+      "bin_hi": 600,
+      "bin_mid": 585,
+      "count": 324
+    }
+  ],
+  "or_quartiles": [
+    {
+      "label": "Q1 (Shortest)",
+      "range": "10-85 min",
+      "cases": 32723,
+      "mortality_pct": 0.58,
+      "icu_pct": 1.04,
+      "median_dur": 48.0
+    },
+    {
+      "label": "Q2",
+      "range": "85-130 min",
+      "cases": 30608,
+      "mortality_pct": 0.91,
+      "icu_pct": 2.89,
+      "median_dur": 108.0
+    },
+    {
+      "label": "Q3",
+      "range": "130-210 min",
+      "cases": 34178,
+      "mortality_pct": 1.06,
+      "icu_pct": 7.45,
+      "median_dur": 170.0
+    },
+    {
+      "label": "Q4 (Longest)",
+      "range": "210-13125 min",
+      "cases": 33450,
+      "mortality_pct": 2.16,
+      "icu_pct": 33.39,
+      "median_dur": 6668.0
+    }
+  ],
+  "outcome_by_dept": [
+    {
+      "dept": "Cardiothoracic Surgery",
+      "code": "CTS",
+      "cases": 8754,
+      "died": 300,
+      "died_pct": 3.43,
+      "icu_survived": 4872,
+      "icu_survived_pct": 55.65,
+      "routine": 3582,
+      "routine_pct": 40.92
+    },
+    {
+      "dept": "Neurosurgery",
+      "code": "NS",
+      "cases": 10172,
+      "died": 213,
+      "died_pct": 2.09,
+      "icu_survived": 4250,
+      "icu_survived_pct": 41.78,
+      "routine": 5709,
+      "routine_pct": 56.12
+    },
+    {
+      "dept": "Oto-laryngology",
+      "code": "OL",
+      "cases": 11702,
+      "died": 187,
+      "died_pct": 1.6,
+      "icu_survived": 575,
+      "icu_survived_pct": 4.91,
+      "routine": 10940,
+      "routine_pct": 93.49
+    },
+    {
+      "dept": "General Surgery",
+      "code": "GS",
+      "cases": 34725,
+      "died": 516,
+      "died_pct": 1.49,
+      "icu_survived": 3111,
+      "icu_survived_pct": 8.96,
+      "routine": 31098,
+      "routine_pct": 89.56
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "code": "OS",
+      "cases": 17433,
+      "died": 147,
+      "died_pct": 0.84,
+      "icu_survived": 607,
+      "icu_survived_pct": 3.48,
+      "routine": 16679,
+      "routine_pct": 95.67
+    },
+    {
+      "dept": "Urology",
+      "code": "UR",
+      "cases": 12230,
+      "died": 72,
+      "died_pct": 0.59,
+      "icu_survived": 110,
+      "icu_survived_pct": 0.9,
+      "routine": 12048,
+      "routine_pct": 98.51
+    },
+    {
+      "dept": "Plastic Surgery",
+      "code": "PS",
+      "cases": 5157,
+      "died": 20,
+      "died_pct": 0.39,
+      "icu_survived": 148,
+      "icu_survived_pct": 2.87,
+      "routine": 4989,
+      "routine_pct": 96.74
+    },
+    {
+      "dept": "Ophthalmology",
+      "code": "OT",
+      "cases": 17249,
+      "died": 53,
+      "died_pct": 0.31,
+      "icu_survived": 13,
+      "icu_survived_pct": 0.08,
+      "routine": 17183,
+      "routine_pct": 99.62
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "code": "OG",
+      "cases": 12946,
+      "died": 31,
+      "died_pct": 0.24,
+      "icu_survived": 258,
+      "icu_survived_pct": 1.99,
+      "routine": 12657,
+      "routine_pct": 97.77
+    }
+  ],
+  "outcome_by_asa": [
+    {
+      "asa": "ASA 1",
+      "cases": 43523,
+      "died": 133,
+      "died_pct": 0.31,
+      "icu_survived": 2029,
+      "icu_survived_pct": 4.66,
+      "routine": 41361,
+      "routine_pct": 95.03
+    },
+    {
+      "asa": "ASA 2",
+      "cases": 71616,
+      "died": 521,
+      "died_pct": 0.73,
+      "icu_survived": 6762,
+      "icu_survived_pct": 9.44,
+      "routine": 64333,
+      "routine_pct": 89.83
+    },
+    {
+      "asa": "ASA 3",
+      "cases": 11481,
+      "died": 566,
+      "died_pct": 4.93,
+      "icu_survived": 4023,
+      "icu_survived_pct": 35.04,
+      "routine": 6892,
+      "routine_pct": 60.03
+    },
+    {
+      "asa": "ASA 4",
+      "cases": 683,
+      "died": 107,
+      "died_pct": 15.67,
+      "icu_survived": 419,
+      "icu_survived_pct": 61.35,
+      "routine": 157,
+      "routine_pct": 22.99
+    },
+    {
+      "asa": "ASA 5",
+      "cases": 52,
+      "died": 13,
+      "died_pct": 25.0,
+      "icu_survived": 32,
+      "icu_survived_pct": 61.54,
+      "routine": 7,
+      "routine_pct": 13.46
+    }
+  ],
+  "outcome_by_age": [
+    {
+      "age_band": "20-29",
+      "cases": 8068,
+      "died": 46,
+      "died_pct": 0.57,
+      "icu_survived": 701,
+      "icu_survived_pct": 8.69,
+      "routine": 7321,
+      "routine_pct": 90.74
+    },
+    {
+      "age_band": "30-39",
+      "cases": 12443,
+      "died": 57,
+      "died_pct": 0.46,
+      "icu_survived": 893,
+      "icu_survived_pct": 7.18,
+      "routine": 11493,
+      "routine_pct": 92.37
+    },
+    {
+      "age_band": "40-49",
+      "cases": 17845,
+      "died": 107,
+      "died_pct": 0.6,
+      "icu_survived": 1401,
+      "icu_survived_pct": 7.85,
+      "routine": 16337,
+      "routine_pct": 91.55
+    },
+    {
+      "age_band": "50-59",
+      "cases": 26159,
+      "died": 212,
+      "died_pct": 0.81,
+      "icu_survived": 2627,
+      "icu_survived_pct": 10.04,
+      "routine": 23320,
+      "routine_pct": 89.15
+    },
+    {
+      "age_band": "60-69",
+      "cases": 31654,
+      "died": 382,
+      "died_pct": 1.21,
+      "icu_survived": 3789,
+      "icu_survived_pct": 11.97,
+      "routine": 27483,
+      "routine_pct": 86.82
+    },
+    {
+      "age_band": "70-79",
+      "cases": 26413,
+      "died": 537,
+      "died_pct": 2.03,
+      "icu_survived": 3415,
+      "icu_survived_pct": 12.93,
+      "routine": 22461,
+      "routine_pct": 85.04
+    },
+    {
+      "age_band": "80-89",
+      "cases": 8109,
+      "died": 206,
+      "died_pct": 2.54,
+      "icu_survived": 1116,
+      "icu_survived_pct": 13.76,
+      "routine": 6787,
+      "routine_pct": 83.7
+    }
+  ],
+  "heatmap_dept_age": [
+    {
+      "dept": "Anesthesiology",
+      "age_band": "30-39",
+      "cases": 12,
+      "mortality_pct": 0.0,
+      "icu_pct": 0.0
+    },
+    {
+      "dept": "Anesthesiology",
+      "age_band": "50-59",
+      "cases": 14,
+      "mortality_pct": 14.29,
+      "icu_pct": 14.29
+    },
+    {
+      "dept": "Anesthesiology",
+      "age_band": "60-69",
+      "cases": 13,
+      "mortality_pct": 0.0,
+      "icu_pct": 0.0
+    },
+    {
+      "dept": "Cardiothoracic Surgery",
+      "age_band": "20-29",
+      "cases": 415,
+      "mortality_pct": 2.89,
+      "icu_pct": 40.0
+    },
+    {
+      "dept": "Cardiothoracic Surgery",
+      "age_band": "30-39",
+      "cases": 393,
+      "mortality_pct": 1.78,
+      "icu_pct": 50.38
+    },
+    {
+      "dept": "Cardiothoracic Surgery",
+      "age_band": "40-49",
+      "cases": 763,
+      "mortality_pct": 2.1,
+      "icu_pct": 46.66
+    },
+    {
+      "dept": "Cardiothoracic Surgery",
+      "age_band": "50-59",
+      "cases": 1531,
+      "mortality_pct": 2.61,
+      "icu_pct": 51.86
+    },
+    {
+      "dept": "Cardiothoracic Surgery",
+      "age_band": "60-69",
+      "cases": 2630,
+      "mortality_pct": 2.51,
+      "icu_pct": 58.97
+    },
+    {
+      "dept": "Cardiothoracic Surgery",
+      "age_band": "70-79",
+      "cases": 2406,
+      "mortality_pct": 5.28,
+      "icu_pct": 68.12
+    },
+    {
+      "dept": "Cardiothoracic Surgery",
+      "age_band": "80-89",
+      "cases": 610,
+      "mortality_pct": 5.25,
+      "icu_pct": 70.0
+    },
+    {
+      "dept": "General Surgery",
+      "age_band": "20-29",
+      "cases": 1047,
+      "mortality_pct": 1.24,
+      "icu_pct": 8.79
+    },
+    {
+      "dept": "General Surgery",
+      "age_band": "30-39",
+      "cases": 2476,
+      "mortality_pct": 1.09,
+      "icu_pct": 4.36
+    },
+    {
+      "dept": "General Surgery",
+      "age_band": "40-49",
+      "cases": 5518,
+      "mortality_pct": 0.74,
+      "icu_pct": 4.78
+    },
+    {
+      "dept": "General Surgery",
+      "age_band": "50-59",
+      "cases": 8781,
+      "mortality_pct": 0.96,
+      "icu_pct": 6.84
+    },
+    {
+      "dept": "General Surgery",
+      "age_band": "60-69",
+      "cases": 8852,
+      "mortality_pct": 1.56,
+      "icu_pct": 9.98
+    },
+    {
+      "dept": "General Surgery",
+      "age_band": "70-79",
+      "cases": 6113,
+      "mortality_pct": 2.52,
+      "icu_pct": 16.13
+    },
+    {
+      "dept": "General Surgery",
+      "age_band": "80-89",
+      "cases": 1882,
+      "mortality_pct": 3.03,
+      "icu_pct": 25.03
+    },
+    {
+      "dept": "General Surgery",
+      "age_band": "90+",
+      "cases": 56,
+      "mortality_pct": 3.57,
+      "icu_pct": 44.64
+    },
+    {
+      "dept": "Internal Medicine",
+      "age_band": "50-59",
+      "cases": 18,
+      "mortality_pct": 5.56,
+      "icu_pct": 33.33
+    },
+    {
+      "dept": "Internal Medicine",
+      "age_band": "60-69",
+      "cases": 25,
+      "mortality_pct": 16.0,
+      "icu_pct": 8.0
+    },
+    {
+      "dept": "Internal Medicine",
+      "age_band": "70-79",
+      "cases": 20,
+      "mortality_pct": 25.0,
+      "icu_pct": 0.0
+    },
+    {
+      "dept": "Neurosurgery",
+      "age_band": "20-29",
+      "cases": 625,
+      "mortality_pct": 1.76,
+      "icu_pct": 51.68
+    },
+    {
+      "dept": "Neurosurgery",
+      "age_band": "30-39",
+      "cases": 921,
+      "mortality_pct": 1.52,
+      "icu_pct": 52.77
+    },
+    {
+      "dept": "Neurosurgery",
+      "age_band": "40-49",
+      "cases": 1362,
+      "mortality_pct": 1.84,
+      "icu_pct": 50.59
+    },
+    {
+      "dept": "Neurosurgery",
+      "age_band": "50-59",
+      "cases": 2339,
+      "mortality_pct": 1.15,
+      "icu_pct": 45.58
+    },
+    {
+      "dept": "Neurosurgery",
+      "age_band": "60-69",
+      "cases": 2725,
+      "mortality_pct": 1.8,
+      "icu_pct": 40.0
+    },
+    {
+      "dept": "Neurosurgery",
+      "age_band": "70-79",
+      "cases": 1801,
+      "mortality_pct": 4.0,
+      "icu_pct": 34.26
+    },
+    {
+      "dept": "Neurosurgery",
+      "age_band": "80-89",
+      "cases": 390,
+      "mortality_pct": 3.85,
+      "icu_pct": 35.64
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "age_band": "20-29",
+      "cases": 738,
+      "mortality_pct": 0.14,
+      "icu_pct": 1.76
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "age_band": "30-39",
+      "cases": 3893,
+      "mortality_pct": 0.03,
+      "icu_pct": 1.41
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "age_band": "40-49",
+      "cases": 3589,
+      "mortality_pct": 0.11,
+      "icu_pct": 1.45
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "age_band": "50-59",
+      "cases": 2463,
+      "mortality_pct": 0.41,
+      "icu_pct": 1.87
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "age_band": "60-69",
+      "cases": 1310,
+      "mortality_pct": 0.69,
+      "icu_pct": 3.74
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "age_band": "70-79",
+      "cases": 775,
+      "mortality_pct": 0.77,
+      "icu_pct": 5.42
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "age_band": "80-89",
+      "cases": 175,
+      "mortality_pct": 0.0,
+      "icu_pct": 6.86
+    },
+    {
+      "dept": "Ophthalmology",
+      "age_band": "20-29",
+      "cases": 656,
+      "mortality_pct": 0.0,
+      "icu_pct": 0.0
+    },
+    {
+      "dept": "Ophthalmology",
+      "age_band": "30-39",
+      "cases": 719,
+      "mortality_pct": 0.28,
+      "icu_pct": 0.14
+    },
+    {
+      "dept": "Ophthalmology",
+      "age_band": "40-49",
+      "cases": 1045,
+      "mortality_pct": 0.0,
+      "icu_pct": 0.1
+    },
+    {
+      "dept": "Ophthalmology",
+      "age_band": "50-59",
+      "cases": 2390,
+      "mortality_pct": 0.21,
+      "icu_pct": 0.08
+    },
+    {
+      "dept": "Ophthalmology",
+      "age_band": "60-69",
+      "cases": 4586,
+      "mortality_pct": 0.2,
+      "icu_pct": 0.09
+    },
+    {
+      "dept": "Ophthalmology",
+      "age_band": "70-79",
+      "cases": 5694,
+      "mortality_pct": 0.39,
+      "icu_pct": 0.07
+    },
+    {
+      "dept": "Ophthalmology",
+      "age_band": "80-89",
+      "cases": 2072,
+      "mortality_pct": 0.68,
+      "icu_pct": 0.14
+    },
+    {
+      "dept": "Ophthalmology",
+      "age_band": "90+",
+      "cases": 87,
+      "mortality_pct": 1.15,
+      "icu_pct": 0.0
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "age_band": "20-29",
+      "cases": 1716,
+      "mortality_pct": 0.0,
+      "icu_pct": 1.52
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "age_band": "30-39",
+      "cases": 1417,
+      "mortality_pct": 0.14,
+      "icu_pct": 2.4
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "age_band": "40-49",
+      "cases": 1672,
+      "mortality_pct": 0.24,
+      "icu_pct": 1.79
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "age_band": "50-59",
+      "cases": 2858,
+      "mortality_pct": 0.35,
+      "icu_pct": 2.9
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "age_band": "60-69",
+      "cases": 4306,
+      "mortality_pct": 0.86,
+      "icu_pct": 4.25
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "age_band": "70-79",
+      "cases": 4043,
+      "mortality_pct": 1.43,
+      "icu_pct": 5.07
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "age_band": "80-89",
+      "cases": 1363,
+      "mortality_pct": 2.42,
+      "icu_pct": 6.16
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "age_band": "90+",
+      "cases": 58,
+      "mortality_pct": 5.17,
+      "icu_pct": 13.79
+    },
+    {
+      "dept": "Oto-laryngology",
+      "age_band": "20-29",
+      "cases": 1408,
+      "mortality_pct": 0.57,
+      "icu_pct": 2.06
+    },
+    {
+      "dept": "Oto-laryngology",
+      "age_band": "30-39",
+      "cases": 1332,
+      "mortality_pct": 0.23,
+      "icu_pct": 2.25
+    },
+    {
+      "dept": "Oto-laryngology",
+      "age_band": "40-49",
+      "cases": 1721,
+      "mortality_pct": 0.41,
+      "icu_pct": 3.2
+    },
+    {
+      "dept": "Oto-laryngology",
+      "age_band": "50-59",
+      "cases": 2640,
+      "mortality_pct": 0.83,
+      "icu_pct": 4.2
+    },
+    {
+      "dept": "Oto-laryngology",
+      "age_band": "60-69",
+      "cases": 2763,
+      "mortality_pct": 2.03,
+      "icu_pct": 7.27
+    },
+    {
+      "dept": "Oto-laryngology",
+      "age_band": "70-79",
+      "cases": 1469,
+      "mortality_pct": 3.74,
+      "icu_pct": 12.73
+    },
+    {
+      "dept": "Oto-laryngology",
+      "age_band": "80-89",
+      "cases": 356,
+      "mortality_pct": 9.55,
+      "icu_pct": 23.6
+    },
+    {
+      "dept": "Oto-laryngology",
+      "age_band": "90+",
+      "cases": 13,
+      "mortality_pct": 15.38,
+      "icu_pct": 46.15
+    },
+    {
+      "dept": "Pediatrics",
+      "age_band": "20-29",
+      "cases": 24,
+      "mortality_pct": 0.0,
+      "icu_pct": 0.0
+    },
+    {
+      "dept": "Plastic Surgery",
+      "age_band": "20-29",
+      "cases": 940,
+      "mortality_pct": 0.0,
+      "icu_pct": 8.94
+    },
+    {
+      "dept": "Plastic Surgery",
+      "age_band": "30-39",
+      "cases": 653,
+      "mortality_pct": 0.0,
+      "icu_pct": 1.68
+    },
+    {
+      "dept": "Plastic Surgery",
+      "age_band": "40-49",
+      "cases": 1198,
+      "mortality_pct": 0.42,
+      "icu_pct": 0.75
+    },
+    {
+      "dept": "Plastic Surgery",
+      "age_band": "50-59",
+      "cases": 1227,
+      "mortality_pct": 0.08,
+      "icu_pct": 0.9
+    },
+    {
+      "dept": "Plastic Surgery",
+      "age_band": "60-69",
+      "cases": 765,
+      "mortality_pct": 0.39,
+      "icu_pct": 2.09
+    },
+    {
+      "dept": "Plastic Surgery",
+      "age_band": "70-79",
+      "cases": 289,
+      "mortality_pct": 2.42,
+      "icu_pct": 4.84
+    },
+    {
+      "dept": "Plastic Surgery",
+      "age_band": "80-89",
+      "cases": 82,
+      "mortality_pct": 4.88,
+      "icu_pct": 3.66
+    },
+    {
+      "dept": "Radiology",
+      "age_band": "30-39",
+      "cases": 14,
+      "mortality_pct": 0.0,
+      "icu_pct": 14.29
+    },
+    {
+      "dept": "Radiology",
+      "age_band": "40-49",
+      "cases": 25,
+      "mortality_pct": 0.0,
+      "icu_pct": 8.0
+    },
+    {
+      "dept": "Radiology",
+      "age_band": "50-59",
+      "cases": 106,
+      "mortality_pct": 0.0,
+      "icu_pct": 12.26
+    },
+    {
+      "dept": "Radiology",
+      "age_band": "60-69",
+      "cases": 145,
+      "mortality_pct": 0.0,
+      "icu_pct": 4.83
+    },
+    {
+      "dept": "Radiology",
+      "age_band": "70-79",
+      "cases": 73,
+      "mortality_pct": 1.37,
+      "icu_pct": 9.59
+    },
+    {
+      "dept": "Radiology",
+      "age_band": "80-89",
+      "cases": 12,
+      "mortality_pct": 8.33,
+      "icu_pct": 33.33
+    },
+    {
+      "dept": "Urology",
+      "age_band": "20-29",
+      "cases": 485,
+      "mortality_pct": 0.0,
+      "icu_pct": 0.0
+    },
+    {
+      "dept": "Urology",
+      "age_band": "30-39",
+      "cases": 600,
+      "mortality_pct": 0.17,
+      "icu_pct": 0.33
+    },
+    {
+      "dept": "Urology",
+      "age_band": "40-49",
+      "cases": 930,
+      "mortality_pct": 0.54,
+      "icu_pct": 1.51
+    },
+    {
+      "dept": "Urology",
+      "age_band": "50-59",
+      "cases": 1786,
+      "mortality_pct": 0.56,
+      "icu_pct": 1.23
+    },
+    {
+      "dept": "Urology",
+      "age_band": "60-69",
+      "cases": 3524,
+      "mortality_pct": 0.31,
+      "icu_pct": 0.71
+    },
+    {
+      "dept": "Urology",
+      "age_band": "70-79",
+      "cases": 3719,
+      "mortality_pct": 0.81,
+      "icu_pct": 1.24
+    },
+    {
+      "dept": "Urology",
+      "age_band": "80-89",
+      "cases": 1154,
+      "mortality_pct": 1.3,
+      "icu_pct": 0.78
+    },
+    {
+      "dept": "Urology",
+      "age_band": "90+",
+      "cases": 32,
+      "mortality_pct": 0.0,
+      "icu_pct": 3.12
+    }
+  ],
+  "sankey_by_dept": [
+    {
+      "dept": "General Surgery",
+      "total": 34725,
+      "icu": 3430,
+      "no_icu": 31295,
+      "died": 516,
+      "icu_died": 319,
+      "icu_survived": 3111,
+      "no_icu_died": 197,
+      "routine": 31098
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "total": 17433,
+      "icu": 653,
+      "no_icu": 16780,
+      "died": 147,
+      "icu_died": 46,
+      "icu_survived": 607,
+      "no_icu_died": 101,
+      "routine": 16679
+    },
+    {
+      "dept": "Ophthalmology",
+      "total": 17249,
+      "icu": 15,
+      "no_icu": 17234,
+      "died": 53,
+      "icu_died": 2,
+      "icu_survived": 13,
+      "no_icu_died": 51,
+      "routine": 17183
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "total": 12946,
+      "icu": 270,
+      "no_icu": 12676,
+      "died": 31,
+      "icu_died": 12,
+      "icu_survived": 258,
+      "no_icu_died": 19,
+      "routine": 12657
+    },
+    {
+      "dept": "Urology",
+      "total": 12230,
+      "icu": 119,
+      "no_icu": 12111,
+      "died": 72,
+      "icu_died": 9,
+      "icu_survived": 110,
+      "no_icu_died": 63,
+      "routine": 12048
+    },
+    {
+      "dept": "Oto-laryngology",
+      "total": 11702,
+      "icu": 703,
+      "no_icu": 10999,
+      "died": 187,
+      "icu_died": 128,
+      "icu_survived": 575,
+      "no_icu_died": 59,
+      "routine": 10940
+    },
+    {
+      "dept": "Neurosurgery",
+      "total": 10172,
+      "icu": 4414,
+      "no_icu": 5758,
+      "died": 213,
+      "icu_died": 164,
+      "icu_survived": 4250,
+      "no_icu_died": 49,
+      "routine": 5709
+    },
+    {
+      "dept": "Cardiothoracic Surgery",
+      "total": 8754,
+      "icu": 5137,
+      "no_icu": 3617,
+      "died": 300,
+      "icu_died": 265,
+      "icu_survived": 4872,
+      "no_icu_died": 35,
+      "routine": 3582
+    },
+    {
+      "dept": "Plastic Surgery",
+      "total": 5157,
+      "icu": 148,
+      "no_icu": 5009,
+      "died": 20,
+      "icu_died": 0,
+      "icu_survived": 148,
+      "no_icu_died": 20,
+      "routine": 4989
+    },
+    {
+      "dept": "Radiology",
+      "total": 379,
+      "icu": 36,
+      "no_icu": 343,
+      "died": 2,
+      "icu_died": 1,
+      "icu_survived": 35,
+      "no_icu_died": 1,
+      "routine": 342
+    },
+    {
+      "dept": "Internal Medicine",
+      "total": 89,
+      "icu": 9,
+      "no_icu": 80,
+      "died": 10,
+      "icu_died": 2,
+      "icu_survived": 7,
+      "no_icu_died": 8,
+      "routine": 72
+    },
+    {
+      "dept": "Anesthesiology",
+      "total": 68,
+      "icu": 5,
+      "no_icu": 63,
+      "died": 4,
+      "icu_died": 4,
+      "icu_survived": 1,
+      "no_icu_died": 0,
+      "routine": 63
+    },
+    {
+      "dept": "Pediatrics",
+      "total": 38,
+      "icu": 0,
+      "no_icu": 38,
+      "died": 0,
+      "icu_died": 0,
+      "icu_survived": 0,
+      "no_icu_died": 0,
+      "routine": 38
+    }
+  ],
+  "sankey_totals": {
+    "total": 130942,
+    "icu": 14939,
+    "no_icu": 116003,
+    "icu_died": 952,
+    "icu_survived": 13987,
+    "no_icu_died": 603,
+    "routine": 115400
+  },
+  "bubble_dept": [
+    {
+      "dept": "General Surgery",
+      "cases": 34725,
+      "mortality_pct": 1.49,
+      "icu_pct": 9.88,
+      "emergency_pct": 10.4
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "cases": 17433,
+      "mortality_pct": 0.84,
+      "icu_pct": 3.75,
+      "emergency_pct": 9.56
+    },
+    {
+      "dept": "Ophthalmology",
+      "cases": 17249,
+      "mortality_pct": 0.31,
+      "icu_pct": 0.09,
+      "emergency_pct": 5.67
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "cases": 12946,
+      "mortality_pct": 0.24,
+      "icu_pct": 2.09,
+      "emergency_pct": 14.49
+    },
+    {
+      "dept": "Urology",
+      "cases": 12230,
+      "mortality_pct": 0.59,
+      "icu_pct": 0.97,
+      "emergency_pct": 1.78
+    },
+    {
+      "dept": "Oto-laryngology",
+      "cases": 11702,
+      "mortality_pct": 1.6,
+      "icu_pct": 6.01,
+      "emergency_pct": 5.61
+    },
+    {
+      "dept": "Neurosurgery",
+      "cases": 10172,
+      "mortality_pct": 2.09,
+      "icu_pct": 43.39,
+      "emergency_pct": 18.2
+    },
+    {
+      "dept": "Cardiothoracic Surgery",
+      "cases": 8754,
+      "mortality_pct": 3.43,
+      "icu_pct": 58.68,
+      "emergency_pct": 12.07
+    },
+    {
+      "dept": "Plastic Surgery",
+      "cases": 5157,
+      "mortality_pct": 0.39,
+      "icu_pct": 2.87,
+      "emergency_pct": 6.07
+    },
+    {
+      "dept": "Radiology",
+      "cases": 379,
+      "mortality_pct": 0.53,
+      "icu_pct": 9.5,
+      "emergency_pct": 9.76
+    },
+    {
+      "dept": "Internal Medicine",
+      "cases": 89,
+      "mortality_pct": 11.24,
+      "icu_pct": 10.11,
+      "emergency_pct": 56.18
+    },
+    {
+      "dept": "Anesthesiology",
+      "cases": 68,
+      "mortality_pct": 5.88,
+      "icu_pct": 7.35,
+      "emergency_pct": 17.65
+    },
+    {
+      "dept": "Pediatrics",
+      "cases": 38,
+      "mortality_pct": 0.0,
+      "icu_pct": 0.0,
+      "emergency_pct": 5.26
+    }
+  ],
+  "radar_dept": [
+    {
+      "dept": "General Surgery",
+      "cases": 34725,
+      "mortality": 1.49,
+      "icu_rate": 9.88,
+      "emergency_rate": 10.4,
+      "median_or_hours": 2.3,
+      "norm_mortality": 13.3,
+      "norm_icu_rate": 16.8,
+      "norm_emergency_rate": 18.5,
+      "norm_median_or_hours": 60.5
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "cases": 17433,
+      "mortality": 0.84,
+      "icu_rate": 3.75,
+      "emergency_rate": 9.56,
+      "median_or_hours": 2.4,
+      "norm_mortality": 7.5,
+      "norm_icu_rate": 6.4,
+      "norm_emergency_rate": 17.0,
+      "norm_median_or_hours": 63.2
+    },
+    {
+      "dept": "Ophthalmology",
+      "cases": 17249,
+      "mortality": 0.31,
+      "icu_rate": 0.09,
+      "emergency_rate": 5.67,
+      "median_or_hours": 0.8,
+      "norm_mortality": 2.8,
+      "norm_icu_rate": 0.2,
+      "norm_emergency_rate": 10.1,
+      "norm_median_or_hours": 21.1
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "cases": 12946,
+      "mortality": 0.24,
+      "icu_rate": 2.09,
+      "emergency_rate": 14.49,
+      "median_or_hours": 2.0,
+      "norm_mortality": 2.1,
+      "norm_icu_rate": 3.6,
+      "norm_emergency_rate": 25.8,
+      "norm_median_or_hours": 52.6
+    },
+    {
+      "dept": "Urology",
+      "cases": 12230,
+      "mortality": 0.59,
+      "icu_rate": 0.97,
+      "emergency_rate": 1.78,
+      "median_or_hours": 2.0,
+      "norm_mortality": 5.2,
+      "norm_icu_rate": 1.7,
+      "norm_emergency_rate": 3.2,
+      "norm_median_or_hours": 52.6
+    },
+    {
+      "dept": "Oto-laryngology",
+      "cases": 11702,
+      "mortality": 1.6,
+      "icu_rate": 6.01,
+      "emergency_rate": 5.61,
+      "median_or_hours": 2.0,
+      "norm_mortality": 14.2,
+      "norm_icu_rate": 10.2,
+      "norm_emergency_rate": 10.0,
+      "norm_median_or_hours": 52.6
+    },
+    {
+      "dept": "Neurosurgery",
+      "cases": 10172,
+      "mortality": 2.09,
+      "icu_rate": 43.39,
+      "emergency_rate": 18.2,
+      "median_or_hours": 3.7,
+      "norm_mortality": 18.6,
+      "norm_icu_rate": 73.9,
+      "norm_emergency_rate": 32.4,
+      "norm_median_or_hours": 97.4
+    },
+    {
+      "dept": "Cardiothoracic Surgery",
+      "cases": 8754,
+      "mortality": 3.43,
+      "icu_rate": 58.68,
+      "emergency_rate": 12.07,
+      "median_or_hours": 3.8,
+      "norm_mortality": 30.5,
+      "norm_icu_rate": 100.0,
+      "norm_emergency_rate": 21.5,
+      "norm_median_or_hours": 100.0
+    },
+    {
+      "dept": "Plastic Surgery",
+      "cases": 5157,
+      "mortality": 0.39,
+      "icu_rate": 2.87,
+      "emergency_rate": 6.07,
+      "median_or_hours": 2.7,
+      "norm_mortality": 3.5,
+      "norm_icu_rate": 4.9,
+      "norm_emergency_rate": 10.8,
+      "norm_median_or_hours": 71.1
+    },
+    {
+      "dept": "Radiology",
+      "cases": 379,
+      "mortality": 0.53,
+      "icu_rate": 9.5,
+      "emergency_rate": 9.76,
+      "median_or_hours": 1.8,
+      "norm_mortality": 4.7,
+      "norm_icu_rate": 16.2,
+      "norm_emergency_rate": 17.4,
+      "norm_median_or_hours": 47.4
+    },
+    {
+      "dept": "Internal Medicine",
+      "cases": 89,
+      "mortality": 11.24,
+      "icu_rate": 10.11,
+      "emergency_rate": 56.18,
+      "median_or_hours": 1.8,
+      "norm_mortality": 100.0,
+      "norm_icu_rate": 17.2,
+      "norm_emergency_rate": 100.0,
+      "norm_median_or_hours": 47.4
+    },
+    {
+      "dept": "Anesthesiology",
+      "cases": 68,
+      "mortality": 5.88,
+      "icu_rate": 7.35,
+      "emergency_rate": 17.65,
+      "median_or_hours": 2.2,
+      "norm_mortality": 52.3,
+      "norm_icu_rate": 12.5,
+      "norm_emergency_rate": 31.4,
+      "norm_median_or_hours": 57.9
+    },
+    {
+      "dept": "Pediatrics",
+      "cases": 38,
+      "mortality": 0.0,
+      "icu_rate": 0.0,
+      "emergency_rate": 5.26,
+      "median_or_hours": 2.2,
+      "norm_mortality": 0.0,
+      "norm_icu_rate": 0.0,
+      "norm_emergency_rate": 9.4,
+      "norm_median_or_hours": 57.9
+    }
+  ],
+  "sparklines_dept_age": [
+    {
+      "dept": "Anesthesiology",
+      "points": [
+        {
+          "age_band": "30-39",
+          "mortality_pct": 0.0,
+          "icu_pct": 0.0,
+          "cases": 12
+        },
+        {
+          "age_band": "40-49",
+          "mortality_pct": 0.0,
+          "icu_pct": 0.0,
+          "cases": 9
+        },
+        {
+          "age_band": "50-59",
+          "mortality_pct": 14.29,
+          "icu_pct": 14.29,
+          "cases": 14
+        },
+        {
+          "age_band": "60-69",
+          "mortality_pct": 0.0,
+          "icu_pct": 0.0,
+          "cases": 13
+        },
+        {
+          "age_band": "70-79",
+          "mortality_pct": 0.0,
+          "icu_pct": 11.11,
+          "cases": 9
+        },
+        {
+          "age_band": "80-89",
+          "mortality_pct": 14.29,
+          "icu_pct": 14.29,
+          "cases": 7
+        }
+      ]
+    },
+    {
+      "dept": "Cardiothoracic Surgery",
+      "points": [
+        {
+          "age_band": "20-29",
+          "mortality_pct": 2.89,
+          "icu_pct": 40.0,
+          "cases": 415
+        },
+        {
+          "age_band": "30-39",
+          "mortality_pct": 1.78,
+          "icu_pct": 50.38,
+          "cases": 393
+        },
+        {
+          "age_band": "40-49",
+          "mortality_pct": 2.1,
+          "icu_pct": 46.66,
+          "cases": 763
+        },
+        {
+          "age_band": "50-59",
+          "mortality_pct": 2.61,
+          "icu_pct": 51.86,
+          "cases": 1531
+        },
+        {
+          "age_band": "60-69",
+          "mortality_pct": 2.51,
+          "icu_pct": 58.97,
+          "cases": 2630
+        },
+        {
+          "age_band": "70-79",
+          "mortality_pct": 5.28,
+          "icu_pct": 68.12,
+          "cases": 2406
+        },
+        {
+          "age_band": "80-89",
+          "mortality_pct": 5.25,
+          "icu_pct": 70.0,
+          "cases": 610
+        },
+        {
+          "age_band": "90+",
+          "mortality_pct": 0.0,
+          "icu_pct": 100.0,
+          "cases": 6
+        }
+      ]
+    },
+    {
+      "dept": "General Surgery",
+      "points": [
+        {
+          "age_band": "20-29",
+          "mortality_pct": 1.24,
+          "icu_pct": 8.79,
+          "cases": 1047
+        },
+        {
+          "age_band": "30-39",
+          "mortality_pct": 1.09,
+          "icu_pct": 4.36,
+          "cases": 2476
+        },
+        {
+          "age_band": "40-49",
+          "mortality_pct": 0.74,
+          "icu_pct": 4.78,
+          "cases": 5518
+        },
+        {
+          "age_band": "50-59",
+          "mortality_pct": 0.96,
+          "icu_pct": 6.84,
+          "cases": 8781
+        },
+        {
+          "age_band": "60-69",
+          "mortality_pct": 1.56,
+          "icu_pct": 9.98,
+          "cases": 8852
+        },
+        {
+          "age_band": "70-79",
+          "mortality_pct": 2.52,
+          "icu_pct": 16.13,
+          "cases": 6113
+        },
+        {
+          "age_band": "80-89",
+          "mortality_pct": 3.03,
+          "icu_pct": 25.03,
+          "cases": 1882
+        },
+        {
+          "age_band": "90+",
+          "mortality_pct": 3.57,
+          "icu_pct": 44.64,
+          "cases": 56
+        }
+      ]
+    },
+    {
+      "dept": "Internal Medicine",
+      "points": [
+        {
+          "age_band": "20-29",
+          "mortality_pct": 0.0,
+          "icu_pct": 12.5,
+          "cases": 8
+        },
+        {
+          "age_band": "30-39",
+          "mortality_pct": 0.0,
+          "icu_pct": 0.0,
+          "cases": 5
+        },
+        {
+          "age_band": "40-49",
+          "mortality_pct": 0.0,
+          "icu_pct": 0.0,
+          "cases": 7
+        },
+        {
+          "age_band": "50-59",
+          "mortality_pct": 5.56,
+          "icu_pct": 33.33,
+          "cases": 18
+        },
+        {
+          "age_band": "60-69",
+          "mortality_pct": 16.0,
+          "icu_pct": 8.0,
+          "cases": 25
+        },
+        {
+          "age_band": "70-79",
+          "mortality_pct": 25.0,
+          "icu_pct": 0.0,
+          "cases": 20
+        },
+        {
+          "age_band": "80-89",
+          "mortality_pct": 0.0,
+          "icu_pct": 0.0,
+          "cases": 6
+        }
+      ]
+    },
+    {
+      "dept": "Neurosurgery",
+      "points": [
+        {
+          "age_band": "20-29",
+          "mortality_pct": 1.76,
+          "icu_pct": 51.68,
+          "cases": 625
+        },
+        {
+          "age_band": "30-39",
+          "mortality_pct": 1.52,
+          "icu_pct": 52.77,
+          "cases": 921
+        },
+        {
+          "age_band": "40-49",
+          "mortality_pct": 1.84,
+          "icu_pct": 50.59,
+          "cases": 1362
+        },
+        {
+          "age_band": "50-59",
+          "mortality_pct": 1.15,
+          "icu_pct": 45.58,
+          "cases": 2339
+        },
+        {
+          "age_band": "60-69",
+          "mortality_pct": 1.8,
+          "icu_pct": 40.0,
+          "cases": 2725
+        },
+        {
+          "age_band": "70-79",
+          "mortality_pct": 4.0,
+          "icu_pct": 34.26,
+          "cases": 1801
+        },
+        {
+          "age_band": "80-89",
+          "mortality_pct": 3.85,
+          "icu_pct": 35.64,
+          "cases": 390
+        },
+        {
+          "age_band": "90+",
+          "mortality_pct": 0.0,
+          "icu_pct": 44.44,
+          "cases": 9
+        }
+      ]
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "points": [
+        {
+          "age_band": "20-29",
+          "mortality_pct": 0.14,
+          "icu_pct": 1.76,
+          "cases": 738
+        },
+        {
+          "age_band": "30-39",
+          "mortality_pct": 0.03,
+          "icu_pct": 1.41,
+          "cases": 3893
+        },
+        {
+          "age_band": "40-49",
+          "mortality_pct": 0.11,
+          "icu_pct": 1.45,
+          "cases": 3589
+        },
+        {
+          "age_band": "50-59",
+          "mortality_pct": 0.41,
+          "icu_pct": 1.87,
+          "cases": 2463
+        },
+        {
+          "age_band": "60-69",
+          "mortality_pct": 0.69,
+          "icu_pct": 3.74,
+          "cases": 1310
+        },
+        {
+          "age_band": "70-79",
+          "mortality_pct": 0.77,
+          "icu_pct": 5.42,
+          "cases": 775
+        },
+        {
+          "age_band": "80-89",
+          "mortality_pct": 0.0,
+          "icu_pct": 6.86,
+          "cases": 175
+        }
+      ]
+    },
+    {
+      "dept": "Ophthalmology",
+      "points": [
+        {
+          "age_band": "20-29",
+          "mortality_pct": 0.0,
+          "icu_pct": 0.0,
+          "cases": 656
+        },
+        {
+          "age_band": "30-39",
+          "mortality_pct": 0.28,
+          "icu_pct": 0.14,
+          "cases": 719
+        },
+        {
+          "age_band": "40-49",
+          "mortality_pct": 0.0,
+          "icu_pct": 0.1,
+          "cases": 1045
+        },
+        {
+          "age_band": "50-59",
+          "mortality_pct": 0.21,
+          "icu_pct": 0.08,
+          "cases": 2390
+        },
+        {
+          "age_band": "60-69",
+          "mortality_pct": 0.2,
+          "icu_pct": 0.09,
+          "cases": 4586
+        },
+        {
+          "age_band": "70-79",
+          "mortality_pct": 0.39,
+          "icu_pct": 0.07,
+          "cases": 5694
+        },
+        {
+          "age_band": "80-89",
+          "mortality_pct": 0.68,
+          "icu_pct": 0.14,
+          "cases": 2072
+        },
+        {
+          "age_band": "90+",
+          "mortality_pct": 1.15,
+          "icu_pct": 0.0,
+          "cases": 87
+        }
+      ]
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "points": [
+        {
+          "age_band": "20-29",
+          "mortality_pct": 0.0,
+          "icu_pct": 1.52,
+          "cases": 1716
+        },
+        {
+          "age_band": "30-39",
+          "mortality_pct": 0.14,
+          "icu_pct": 2.4,
+          "cases": 1417
+        },
+        {
+          "age_band": "40-49",
+          "mortality_pct": 0.24,
+          "icu_pct": 1.79,
+          "cases": 1672
+        },
+        {
+          "age_band": "50-59",
+          "mortality_pct": 0.35,
+          "icu_pct": 2.9,
+          "cases": 2858
+        },
+        {
+          "age_band": "60-69",
+          "mortality_pct": 0.86,
+          "icu_pct": 4.25,
+          "cases": 4306
+        },
+        {
+          "age_band": "70-79",
+          "mortality_pct": 1.43,
+          "icu_pct": 5.07,
+          "cases": 4043
+        },
+        {
+          "age_band": "80-89",
+          "mortality_pct": 2.42,
+          "icu_pct": 6.16,
+          "cases": 1363
+        },
+        {
+          "age_band": "90+",
+          "mortality_pct": 5.17,
+          "icu_pct": 13.79,
+          "cases": 58
+        }
+      ]
+    },
+    {
+      "dept": "Oto-laryngology",
+      "points": [
+        {
+          "age_band": "20-29",
+          "mortality_pct": 0.57,
+          "icu_pct": 2.06,
+          "cases": 1408
+        },
+        {
+          "age_band": "30-39",
+          "mortality_pct": 0.23,
+          "icu_pct": 2.25,
+          "cases": 1332
+        },
+        {
+          "age_band": "40-49",
+          "mortality_pct": 0.41,
+          "icu_pct": 3.2,
+          "cases": 1721
+        },
+        {
+          "age_band": "50-59",
+          "mortality_pct": 0.83,
+          "icu_pct": 4.2,
+          "cases": 2640
+        },
+        {
+          "age_band": "60-69",
+          "mortality_pct": 2.03,
+          "icu_pct": 7.27,
+          "cases": 2763
+        },
+        {
+          "age_band": "70-79",
+          "mortality_pct": 3.74,
+          "icu_pct": 12.73,
+          "cases": 1469
+        },
+        {
+          "age_band": "80-89",
+          "mortality_pct": 9.55,
+          "icu_pct": 23.6,
+          "cases": 356
+        },
+        {
+          "age_band": "90+",
+          "mortality_pct": 15.38,
+          "icu_pct": 46.15,
+          "cases": 13
+        }
+      ]
+    },
+    {
+      "dept": "Pediatrics",
+      "points": [
+        {
+          "age_band": "20-29",
+          "mortality_pct": 0.0,
+          "icu_pct": 0.0,
+          "cases": 24
+        },
+        {
+          "age_band": "30-39",
+          "mortality_pct": 0.0,
+          "icu_pct": 0.0,
+          "cases": 8
+        },
+        {
+          "age_band": "40-49",
+          "mortality_pct": 0.0,
+          "icu_pct": 0.0,
+          "cases": 5
+        }
+      ]
+    },
+    {
+      "dept": "Plastic Surgery",
+      "points": [
+        {
+          "age_band": "20-29",
+          "mortality_pct": 0.0,
+          "icu_pct": 8.94,
+          "cases": 940
+        },
+        {
+          "age_band": "30-39",
+          "mortality_pct": 0.0,
+          "icu_pct": 1.68,
+          "cases": 653
+        },
+        {
+          "age_band": "40-49",
+          "mortality_pct": 0.42,
+          "icu_pct": 0.75,
+          "cases": 1198
+        },
+        {
+          "age_band": "50-59",
+          "mortality_pct": 0.08,
+          "icu_pct": 0.9,
+          "cases": 1227
+        },
+        {
+          "age_band": "60-69",
+          "mortality_pct": 0.39,
+          "icu_pct": 2.09,
+          "cases": 765
+        },
+        {
+          "age_band": "70-79",
+          "mortality_pct": 2.42,
+          "icu_pct": 4.84,
+          "cases": 289
+        },
+        {
+          "age_band": "80-89",
+          "mortality_pct": 4.88,
+          "icu_pct": 3.66,
+          "cases": 82
+        }
+      ]
+    },
+    {
+      "dept": "Radiology",
+      "points": [
+        {
+          "age_band": "30-39",
+          "mortality_pct": 0.0,
+          "icu_pct": 14.29,
+          "cases": 14
+        },
+        {
+          "age_band": "40-49",
+          "mortality_pct": 0.0,
+          "icu_pct": 8.0,
+          "cases": 25
+        },
+        {
+          "age_band": "50-59",
+          "mortality_pct": 0.0,
+          "icu_pct": 12.26,
+          "cases": 106
+        },
+        {
+          "age_band": "60-69",
+          "mortality_pct": 0.0,
+          "icu_pct": 4.83,
+          "cases": 145
+        },
+        {
+          "age_band": "70-79",
+          "mortality_pct": 1.37,
+          "icu_pct": 9.59,
+          "cases": 73
+        },
+        {
+          "age_band": "80-89",
+          "mortality_pct": 8.33,
+          "icu_pct": 33.33,
+          "cases": 12
+        }
+      ]
+    },
+    {
+      "dept": "Urology",
+      "points": [
+        {
+          "age_band": "20-29",
+          "mortality_pct": 0.0,
+          "icu_pct": 0.0,
+          "cases": 485
+        },
+        {
+          "age_band": "30-39",
+          "mortality_pct": 0.17,
+          "icu_pct": 0.33,
+          "cases": 600
+        },
+        {
+          "age_band": "40-49",
+          "mortality_pct": 0.54,
+          "icu_pct": 1.51,
+          "cases": 930
+        },
+        {
+          "age_band": "50-59",
+          "mortality_pct": 0.56,
+          "icu_pct": 1.23,
+          "cases": 1786
+        },
+        {
+          "age_band": "60-69",
+          "mortality_pct": 0.31,
+          "icu_pct": 0.71,
+          "cases": 3524
+        },
+        {
+          "age_band": "70-79",
+          "mortality_pct": 0.81,
+          "icu_pct": 1.24,
+          "cases": 3719
+        },
+        {
+          "age_band": "80-89",
+          "mortality_pct": 1.3,
+          "icu_pct": 0.78,
+          "cases": 1154
+        },
+        {
+          "age_band": "90+",
+          "mortality_pct": 0.0,
+          "icu_pct": 3.12,
+          "cases": 32
+        }
+      ]
+    }
+  ],
+  "or_utilisation": [
+    {
+      "dept": "Ophthalmology",
+      "cases": 17240,
+      "median_setup_pct": 33.3,
+      "median_surg_pct": 58.8,
+      "median_teardown_pct": 4.1,
+      "median_setup_min": 20,
+      "median_surg_min": 25,
+      "median_teardown_min": 5,
+      "median_total_min": 50,
+      "median_efficiency": 58.8
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "cases": 17427,
+      "median_setup_pct": 33.3,
+      "median_surg_pct": 60.0,
+      "median_teardown_pct": 6.5,
+      "median_setup_min": 45,
+      "median_surg_min": 85,
+      "median_teardown_min": 10,
+      "median_total_min": 145,
+      "median_efficiency": 60.0
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "cases": 12939,
+      "median_setup_pct": 30.0,
+      "median_surg_pct": 63.6,
+      "median_teardown_pct": 6.1,
+      "median_setup_min": 35,
+      "median_surg_min": 75,
+      "median_teardown_min": 10,
+      "median_total_min": 120,
+      "median_efficiency": 63.6
+    },
+    {
+      "dept": "Urology",
+      "cases": 12213,
+      "median_setup_pct": 27.8,
+      "median_surg_pct": 65.4,
+      "median_teardown_pct": 6.2,
+      "median_setup_min": 35,
+      "median_surg_min": 80,
+      "median_teardown_min": 10,
+      "median_total_min": 120,
+      "median_efficiency": 65.4
+    },
+    {
+      "dept": "Oto-laryngology",
+      "cases": 11699,
+      "median_setup_pct": 26.7,
+      "median_surg_pct": 65.7,
+      "median_teardown_pct": 6.5,
+      "median_setup_min": 35,
+      "median_surg_min": 80,
+      "median_teardown_min": 10,
+      "median_total_min": 120,
+      "median_efficiency": 65.7
+    },
+    {
+      "dept": "Neurosurgery",
+      "cases": 10169,
+      "median_setup_pct": 25.0,
+      "median_surg_pct": 68.9,
+      "median_teardown_pct": 5.0,
+      "median_setup_min": 60,
+      "median_surg_min": 145,
+      "median_teardown_min": 10,
+      "median_total_min": 220,
+      "median_efficiency": 68.9
+    },
+    {
+      "dept": "General Surgery",
+      "cases": 34720,
+      "median_setup_pct": 24.0,
+      "median_surg_pct": 69.7,
+      "median_teardown_pct": 5.4,
+      "median_setup_min": 35,
+      "median_surg_min": 95,
+      "median_teardown_min": 10,
+      "median_total_min": 140,
+      "median_efficiency": 69.7
+    },
+    {
+      "dept": "Cardiothoracic Surgery",
+      "cases": 8751,
+      "median_setup_pct": 24.1,
+      "median_surg_pct": 70.8,
+      "median_teardown_pct": 4.4,
+      "median_setup_min": 60,
+      "median_surg_min": 160,
+      "median_teardown_min": 10,
+      "median_total_min": 230,
+      "median_efficiency": 70.8
+    },
+    {
+      "dept": "Plastic Surgery",
+      "cases": 5156,
+      "median_setup_pct": 23.3,
+      "median_surg_pct": 70.8,
+      "median_teardown_pct": 5.0,
+      "median_setup_min": 35,
+      "median_surg_min": 110,
+      "median_teardown_min": 10,
+      "median_total_min": 160,
+      "median_efficiency": 70.8
+    }
+  ],
+  "or_util_overall": {
+    "total_cases": 130314,
+    "median_efficiency": 65.9,
+    "median_setup_pct": 27.7,
+    "median_teardown_pct": 5.6,
+    "median_setup_min": 35,
+    "median_teardown_min": 10
+  },
+  "icu_burden": [
+    {
+      "dept": "Neurosurgery",
+      "total_cases": 10172,
+      "icu_cases": 4414,
+      "icu_rate": 43.39,
+      "total_icu_days": 24792,
+      "pct_of_total_icu_days": 34.0,
+      "avg_icu_days": 5.6,
+      "median_icu_days": 1.0,
+      "p75_icu_days": 2.0,
+      "p90_icu_days": 6.8
+    },
+    {
+      "dept": "Cardiothoracic Surgery",
+      "total_cases": 8754,
+      "icu_cases": 5136,
+      "icu_rate": 58.67,
+      "total_icu_days": 17760,
+      "pct_of_total_icu_days": 24.4,
+      "avg_icu_days": 3.5,
+      "median_icu_days": 1.1,
+      "p75_icu_days": 2.9,
+      "p90_icu_days": 6.1
+    },
+    {
+      "dept": "Oto-laryngology",
+      "total_cases": 11702,
+      "icu_cases": 703,
+      "icu_rate": 6.01,
+      "total_icu_days": 14374,
+      "pct_of_total_icu_days": 19.7,
+      "avg_icu_days": 20.4,
+      "median_icu_days": 5.0,
+      "p75_icu_days": 19.1,
+      "p90_icu_days": 32.5
+    },
+    {
+      "dept": "General Surgery",
+      "total_cases": 34725,
+      "icu_cases": 3430,
+      "icu_rate": 9.88,
+      "total_icu_days": 12462,
+      "pct_of_total_icu_days": 17.1,
+      "avg_icu_days": 3.6,
+      "median_icu_days": 1.1,
+      "p75_icu_days": 3.5,
+      "p90_icu_days": 5.9
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "total_cases": 17433,
+      "icu_cases": 653,
+      "icu_rate": 3.75,
+      "total_icu_days": 2193,
+      "pct_of_total_icu_days": 3.0,
+      "avg_icu_days": 3.4,
+      "median_icu_days": 0.9,
+      "p75_icu_days": 1.7,
+      "p90_icu_days": 6.6
+    },
+    {
+      "dept": "Plastic Surgery",
+      "total_cases": 5157,
+      "icu_cases": 148,
+      "icu_rate": 2.87,
+      "total_icu_days": 646,
+      "pct_of_total_icu_days": 0.9,
+      "avg_icu_days": 4.4,
+      "median_icu_days": 1.2,
+      "p75_icu_days": 2.5,
+      "p90_icu_days": 6.8
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "total_cases": 12946,
+      "icu_cases": 270,
+      "icu_rate": 2.09,
+      "total_icu_days": 420,
+      "pct_of_total_icu_days": 0.6,
+      "avg_icu_days": 1.6,
+      "median_icu_days": 0.8,
+      "p75_icu_days": 1.2,
+      "p90_icu_days": 2.5
+    },
+    {
+      "dept": "Urology",
+      "total_cases": 12230,
+      "icu_cases": 119,
+      "icu_rate": 0.97,
+      "total_icu_days": 168,
+      "pct_of_total_icu_days": 0.2,
+      "avg_icu_days": 1.4,
+      "median_icu_days": 0.9,
+      "p75_icu_days": 1.1,
+      "p90_icu_days": 2.4
+    },
+    {
+      "dept": "Ophthalmology",
+      "total_cases": 17249,
+      "icu_cases": 15,
+      "icu_rate": 0.09,
+      "total_icu_days": 35,
+      "pct_of_total_icu_days": 0.0,
+      "avg_icu_days": 2.3,
+      "median_icu_days": 0.7,
+      "p75_icu_days": 2.0,
+      "p90_icu_days": 4.6
+    }
+  ],
+  "icu_burden_totals": {
+    "total_icu_bed_days": 72851,
+    "total_icu_cases": 14888
+  },
+  "los_by_dept": [
+    {
+      "dept": "Cardiothoracic Surgery",
+      "cases": 8754,
+      "median": 10.0,
+      "q25": 6.0,
+      "q75": 18.0,
+      "p10": 4.0,
+      "p90": 37.0,
+      "mean": 19.5,
+      "routine_median": 6.0,
+      "icu_median": 13.0,
+      "died_median": 31.0
+    },
+    {
+      "dept": "Orthopedic Surgery",
+      "cases": 17433,
+      "median": 9.0,
+      "q25": 5.0,
+      "q75": 15.0,
+      "p10": 4.0,
+      "p90": 24.0,
+      "mean": 13.3,
+      "routine_median": 8.0,
+      "icu_median": 19.0,
+      "died_median": 21.0
+    },
+    {
+      "dept": "General Surgery",
+      "cases": 34725,
+      "median": 8.0,
+      "q25": 5.0,
+      "q75": 11.0,
+      "p10": 3.0,
+      "p90": 18.0,
+      "mean": 10.7,
+      "routine_median": 7.0,
+      "icu_median": 17.0,
+      "died_median": 18.0
+    },
+    {
+      "dept": "Neurosurgery",
+      "cases": 10172,
+      "median": 8.0,
+      "q25": 5.0,
+      "q75": 13.0,
+      "p10": 3.0,
+      "p90": 31.0,
+      "mean": 18.4,
+      "routine_median": 5.0,
+      "icu_median": 10.0,
+      "died_median": 21.0
+    },
+    {
+      "dept": "Plastic Surgery",
+      "cases": 5157,
+      "median": 7.0,
+      "q25": 4.0,
+      "q75": 9.0,
+      "p10": 3.0,
+      "p90": 12.0,
+      "mean": 8.8,
+      "routine_median": 6.0,
+      "icu_median": 9.0,
+      "died_median": 22.0
+    },
+    {
+      "dept": "Obstetrics & Gynaecology",
+      "cases": 12946,
+      "median": 5.0,
+      "q25": 4.0,
+      "q75": 7.0,
+      "p10": 2.0,
+      "p90": 12.0,
+      "mean": 7.3,
+      "routine_median": 5.0,
+      "icu_median": 16.0,
+      "died_median": 22.0
+    },
+    {
+      "dept": "Oto-laryngology",
+      "cases": 11702,
+      "median": 4.0,
+      "q25": 3.0,
+      "q75": 5.0,
+      "p10": 3.0,
+      "p90": 12.0,
+      "mean": 9.1,
+      "routine_median": 3.0,
+      "icu_median": 26.0,
+      "died_median": 36.0
+    },
+    {
+      "dept": "Urology",
+      "cases": 12230,
+      "median": 4.0,
+      "q25": 3.0,
+      "q75": 6.0,
+      "p10": 3.0,
+      "p90": 9.0,
+      "mean": 5.8,
+      "routine_median": 4.0,
+      "icu_median": 11.0,
+      "died_median": 6.0
+    },
+    {
+      "dept": "Ophthalmology",
+      "cases": 17249,
+      "median": 1.0,
+      "q25": 1.0,
+      "q75": 3.0,
+      "p10": 1.0,
+      "p90": 4.0,
+      "mean": 2.2,
+      "routine_median": 1.0,
+      "icu_median": 5.0,
+      "died_median": 2.0
+    }
+  ]
+}
